@@ -1,0 +1,12 @@
+# Windows / OneDrive
+desktop.ini
+Thumbs.db
+
+# Raw prints and drafts (kept in saucedemo_guia)
+_raw-prints/
+
+# Cypress (test cycle 2)
+node_modules/
+cypress.env.json
+cypress/videos/
+cypress/screenshots/
